@@ -9,23 +9,23 @@ class Chernabog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/dataquail/chernabog/releases/download/v0.19.0/chernabog-v0.19.0-darwin-arm64.tar.gz"
-      sha256 "3f3567e20e0ee576f1ed7be771f342c06c7d772967aec2dca829b7769bc4f078"
+      url "https://github.com/dataquail/chernabog/releases/download/v0.19.1/chernabog-v0.19.1-darwin-arm64.tar.gz"
+      sha256 "fb4d45244c5b1dbce01478cd0c61d06ac755cdb38e6d2e754332fb783d85e95d"
     end
     on_intel do
-      url "https://github.com/dataquail/chernabog/releases/download/v0.19.0/chernabog-v0.19.0-darwin-x64.tar.gz"
-      sha256 "7466d7c8d40810bea4642ce2af3c2ca5a62c2457d3e1bab86853056a62b9a359"
+      url "https://github.com/dataquail/chernabog/releases/download/v0.19.1/chernabog-v0.19.1-darwin-x64.tar.gz"
+      sha256 "2c1edac42bb9c9ecc729e30d306797fe3ab1bcbe062459ccbad7d45b21c8d2e2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/dataquail/chernabog/releases/download/v0.19.0/chernabog-v0.19.0-linux-arm64.tar.gz"
-      sha256 "1fb13b9db6da7ea4e8c3c6bef9831048157dc07343a7e4068eb6776ca491c8b2"
+      url "https://github.com/dataquail/chernabog/releases/download/v0.19.1/chernabog-v0.19.1-linux-arm64.tar.gz"
+      sha256 "f2ec79dee55accf9205554f477c301ad59dcf2e628a69ff02f65fd33ef6ecb0b"
     end
     on_intel do
-      url "https://github.com/dataquail/chernabog/releases/download/v0.19.0/chernabog-v0.19.0-linux-x64.tar.gz"
-      sha256 "b2228286c125a6c8ddd3d482984625ccb309f5fae0255da670f44b419d3e3d7a"
+      url "https://github.com/dataquail/chernabog/releases/download/v0.19.1/chernabog-v0.19.1-linux-x64.tar.gz"
+      sha256 "b8c767bda47663fdf376feae03b61799eee1d4c639e4dd994adb918ec02ea7e0"
     end
   end
 
